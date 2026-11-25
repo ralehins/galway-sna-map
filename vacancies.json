@@ -1,15 +1,6 @@
 {
-  "scraped_at": "2026-11-24T18:24:48.779922Z",
+  "scraped_at": "2026-11-25T17:39:47.318946Z",
   "county": "Galway",
   "category": "SNA",
-  "vacancies": [
-    {
-      "post_id": "264015",
-      "school_name": "St Marys NS",
-      "post_title": "Special Needs Assistant",
-      "post_type": "Part-Time",
-      "county": "Galway",
-      "roll_number": "18125T"
-    }
-  ]
+  "vacancies": []
 }
