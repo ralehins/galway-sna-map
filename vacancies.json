@@ -1,6 +1,16 @@
 {
-  "scraped_at": "2026-12-08T19:08:45.109259Z",
+  "scraped_at": "2026-12-09T21:50:37.386083Z",
   "county": "Galway",
   "category": "SNA",
-  "vacancies": []
+  "vacancies": [
+    {
+      "post_id": "264678",
+      "school_name": "Sacred Heart NS",
+      "post_title": "Special Needs Assistant",
+      "post_type": "Permanent",
+      "county": "Galway",
+      "closing_date": "22/12/2026",
+      "roll_number": "17368R"
+    }
+  ]
 }
