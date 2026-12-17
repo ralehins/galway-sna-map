@@ -1,8 +1,17 @@
 {
-  "scraped_at": "2026-12-16T17:38:25.374237Z",
+  "scraped_at": "2026-12-17T13:51:22.222738Z",
   "county": "Galway",
   "category": "SNA",
   "vacancies": [
+    {
+      "post_id": "264826",
+      "school_name": "Scoil Chaitriona Senior",
+      "post_title": "Special Needs Assistant",
+      "post_type": "Part-Time",
+      "county": "Galway",
+      "closing_date": "31/12/2026",
+      "roll_number": "19468I"
+    },
     {
       "post_id": "264678",
       "school_name": "Sacred Heart NS",
