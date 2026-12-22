@@ -1,8 +1,26 @@
 {
-  "scraped_at": "2026-12-21T16:21:41.993069Z",
+  "scraped_at": "2026-12-22T14:40:41.035845Z",
   "county": "Galway",
   "category": "SNA",
   "vacancies": [
+    {
+      "post_id": "264897",
+      "school_name": "Claregalway Educate Together N.S.",
+      "post_title": "Special Needs Assistant",
+      "post_type": "Part-Time",
+      "county": "Galway",
+      "closing_date": "18/01/2027",
+      "roll_number": "20211B"
+    },
+    {
+      "post_id": "264925",
+      "school_name": "SN Aird Mhóir",
+      "post_title": "Special Needs Assistant",
+      "post_type": "Part-Time",
+      "county": "Galway",
+      "closing_date": "13/01/2027",
+      "roll_number": "10591I"
+    },
     {
       "post_id": "264826",
       "school_name": "Scoil Chaitriona Senior",
